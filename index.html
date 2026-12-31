@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Sky check ✦</h1>
+  <form id="form" novalidate>
+    <label for="city">City name</label>
+    <input id="city" type="search" placeholder="Pune" autocomplete="off" maxlength="60">
+    <button id="search">Search</button>
+  </form>
+  <div class="chips">
+    <button type="button">Nashik</button><button type="button">Mumbai</button><button type="button">Pune</button><button type="button">Tokyo</button>
+  </div>
+  <p id="status" role="status">Search for a city to see its weather.</p>
+  <div id="current"></div>
+  <div id="forecast"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
